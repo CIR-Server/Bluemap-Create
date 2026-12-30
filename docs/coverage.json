@@ -1,0 +1,175 @@
+{
+  "totals": {
+    "ids": 1541,
+    "cases": 17619,
+    "visible": 17607,
+    "missing": 0
+  },
+  "namespaces": {
+    "create": {
+      "ids": 643,
+      "cases": 7890,
+      "visible": 7884,
+      "missing": 0
+    },
+    "createprism": {
+      "ids": 51,
+      "cases": 279,
+      "visible": 279,
+      "missing": 0
+    },
+    "copycats": {
+      "ids": 46,
+      "cases": 53,
+      "visible": 52,
+      "missing": 0
+    },
+    "create_aeronautics_toolgun": {
+      "ids": 1,
+      "cases": 1,
+      "visible": 1,
+      "missing": 0
+    },
+    "create_confectionery": {
+      "ids": 27,
+      "cases": 316,
+      "visible": 316,
+      "missing": 0
+    },
+    "create_dragons_plus": {
+      "ids": 56,
+      "cases": 66,
+      "visible": 66,
+      "missing": 0
+    },
+    "create_enchantment_industry": {
+      "ids": 20,
+      "cases": 212,
+      "visible": 212,
+      "missing": 0
+    },
+    "create_flight_control": {
+      "ids": 29,
+      "cases": 788,
+      "visible": 784,
+      "missing": 0
+    },
+    "create_integrated_farming": {
+      "ids": 21,
+      "cases": 175,
+      "visible": 175,
+      "missing": 0
+    },
+    "create_jetpack": {
+      "ids": 2,
+      "cases": 16,
+      "visible": 16,
+      "missing": 0
+    },
+    "create_power_loader": {
+      "ids": 4,
+      "cases": 36,
+      "visible": 36,
+      "missing": 0
+    },
+    "create_sequenced_mechanical_arm": {
+      "ids": 2,
+      "cases": 6,
+      "visible": 6,
+      "missing": 0
+    },
+    "create_things_and_misc": {
+      "ids": 65,
+      "cases": 392,
+      "visible": 392,
+      "missing": 0
+    },
+    "createaddition": {
+      "ids": 25,
+      "cases": 222,
+      "visible": 222,
+      "missing": 0
+    },
+    "createdeco": {
+      "ids": 389,
+      "cases": 5807,
+      "visible": 5807,
+      "missing": 0
+    },
+    "createdieselgenerators": {
+      "ids": 65,
+      "cases": 440,
+      "visible": 440,
+      "missing": 0
+    },
+    "createmechanicalconfection": {
+      "ids": 12,
+      "cases": 147,
+      "visible": 147,
+      "missing": 0
+    },
+    "createoreexcavation": {
+      "ids": 6,
+      "cases": 12,
+      "visible": 11,
+      "missing": 0
+    },
+    "createpropulsion": {
+      "ids": 48,
+      "cases": 314,
+      "visible": 314,
+      "missing": 0
+    },
+    "createrailwaysnavigator": {
+      "ids": 10,
+      "cases": 241,
+      "visible": 241,
+      "missing": 0
+    },
+    "createstockbridge": {
+      "ids": 1,
+      "cases": 2,
+      "visible": 2,
+      "missing": 0
+    },
+    "twilightforest": {
+      "ids": 18,
+      "cases": 204,
+      "visible": 204,
+      "missing": 0
+    }
+  },
+  "identical_tiles": 140,
+  "scene_vertices": {
+    "create:block/belt": 246,
+    "create:block/belt_offset": 138,
+    "create:block/brass_gearbox": 270,
+    "create:block/crushing_wheel_insert": 768,
+    "create:block/crushing_wheel_plates": 576,
+    "minecraft:block/dark_oak_log": 144,
+    "minecraft:block/dark_oak_log_top": 96,
+    "minecraft:block/oak_log": 216,
+    "minecraft:block/oak_log_top": 12,
+    "minecraft:block/oak_planks": 4848,
+    "minecraft:block/spruce_log_top": 36,
+    "minecraft:block/stripped_dark_oak_log_top": 12,
+    "minecraft:block/white_concrete": 49152,
+    "create:block/axis": 168,
+    "create:block/axis_top": 108,
+    "create:block/cogwheel": 432,
+    "create:block/cogwheel_axis": 48,
+    "create:block/flywheel": 936,
+    "create:block/large_cogwheel": 516,
+    "create:block/standard_track": 5988,
+    "create:block/standard_track_crossing": 36,
+    "create:block/standard_track_mip": 1080,
+    "create:block/vault/vault_bottom_large": 90,
+    "create:block/vault/vault_front_large": 108,
+    "create:block/vault/vault_side_large": 180,
+    "create:block/vault/vault_top_large": 90,
+    "create:block/waterwheel_metal": 1296,
+    "createprism:block/brass_glass_casing_connected": 234,
+    "createprism:block/encased_cogwheels/brass_encased_cogwheel_side": 168,
+    "minecraft:entity/player/wide/steve": 72
+  }
+}

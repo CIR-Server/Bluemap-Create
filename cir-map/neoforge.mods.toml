@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved. See included third-party notices."
+[[mods]]
+modId="bluemap_create"
+version="1.0.0"
+displayName="Bluemap Create"
+displayTest="IGNORE_SERVER_VERSION"
+logoFile="icon.png"
+description='''在 BlueMap 快照中显示机械动力的传送带、齿轮、轨道、连接玻璃和合并保险库。'''
+[[dependencies.bluemap_create]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.bluemap_create]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.bluemap_create]]
+modId="bluemap"
+type="required"
+versionRange="[5.7]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.bluemap_create]]
+modId="create"
+type="required"
+versionRange="[6.0.10,6.1)"
+ordering="AFTER"
+side="BOTH"
